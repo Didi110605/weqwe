@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef5b8"/>
+      <stop offset="100%" stop-color="#dce88a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <text x="400" y="240" text-anchor="middle" fill="#5c5a3e" font-size="34" font-family="Arial" font-weight="bold">Пассажирам.РФ</text>
+</svg>
